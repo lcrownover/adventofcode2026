@@ -1,3 +1,5 @@
 # adventofcode 2026
 
-yeah, this year's ugly... no time, just hacky python probably
+This year's theme is.... new language every day!
+
+I really screwed myself starting with Python and Go :)
