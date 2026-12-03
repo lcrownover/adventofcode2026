@@ -32,9 +32,8 @@ function countRotatedSquares(array $grid, int $curY, int $curX): int {
     for ($y=$curY; $y < count($grid); $y++) {
         for ($x=0; $x < count($grid); $x++) {
             /* On the first line, we only check right of x */
-            if ($y == $curY && $x <= $curX) {
-                continue;
-            }
+            if ($y == $curY && $x <= $curX) { continue; }
+
             if (isTree(getLocation($grid, $y, $x))) {
                 $shiftX = $x - $curX;
                 $shiftY = $y - $curY;
