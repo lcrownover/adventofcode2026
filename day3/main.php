@@ -51,6 +51,8 @@ function countRotatedSquares(array $grid, int $curY, int $curX): int {
 
                 /* don't search up */
                 if ($bottomLeftTreeY <= $curY) { continue; }
+
+                /* success */
                 $squares++;
             }
         }
